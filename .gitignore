@@ -1,0 +1,7 @@
+/build
+/.hvigor
+/.sign
+/oh_modules
+/entry/build
+/entry/.preview
+local.properties
